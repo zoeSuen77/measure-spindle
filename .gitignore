@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+*.ims
+*.h5
+*.xlsx
+*.csv
+*.zip
+*.roi
+*.png
+*.html
+run.json
+out/
+outputs/
+results/
